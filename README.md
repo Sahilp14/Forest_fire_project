@@ -72,7 +72,7 @@ Decision Tree
 Random Forest
 Support Vector Machine (SVM)
 K-Nearest Neighbors (KNN)
-XGBoost (optional)
+XGBoost 
 
 The final model is able to predict:
 Probability of fire occurrence
